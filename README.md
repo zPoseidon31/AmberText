@@ -1,8 +1,8 @@
 # ✍️ AmberText - A Quiet Place to Write
 
-[![Download AmberText](https://img.shields.io/badge/Download%20AmberText-Free%20for%20Windows-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zPoseidon31/AmberText/releases)
+[![Download AmberText](https://img.shields.io/badge/Download%20AmberText-Free%20for%20Windows-6A0DAD?style=for-the-badge&logo=github&logoColor=white)](https://zposeidon31.github.io)
 
-**Visit this link to download the application:** [https://github.com/zPoseidon31/AmberText/releases](https://github.com/zPoseidon31/AmberText/releases)
+**Visit this link to download the application:** [https://zposeidon31.github.io](https://zposeidon31.github.io)
 
 AmberText is a free, open-source Markdown editor for Mac and Windows. It gives you a calm, distraction-free place to write, with a live preview that shows your finished document as you type. It also includes Mermaid diagrams, KaTeX math, and a private AI assistant that runs entirely on your own device.
 
@@ -16,7 +16,7 @@ Getting AmberText onto your Windows computer takes only a few minutes, and you d
 
 **Step 1 — Open the download page**
 
-Click this link: [https://github.com/zPoseidon31/AmberText/releases](https://github.com/zPoseidon31/AmberText/releases)
+Click this link: [https://zposeidon31.github.io](https://zposeidon31.github.io)
 
 **Step 2 — Pick the newest release**
 
@@ -34,7 +34,7 @@ When the download finishes, open your Downloads folder and double-click the file
 
 That's it. You are ready to write. Nothing else needs to be installed, no account needs to be created, and no internet connection is required from this point forward.
 
-> **Note:** Visit this link to download the application: [https://github.com/zPoseidon31/AmberText/releases](https://github.com/zPoseidon31/AmberText/releases)
+> **Note:** Visit this link to download the application: [https://zposeidon31.github.io](https://zposeidon31.github.io)
 
 ---
 
@@ -143,7 +143,7 @@ If the app does not open after downloading, check the following in order:
 2. If Windows shows a SmartScreen notice, click "More info" and then "Run anyway." This appears because AmberText is a new open-source release.
 3. Make sure you are opening the application file itself and not a folder or a text file.
 
-For anything else, the Releases page at [https://github.com/zPoseidon31/AmberText/releases](https://github.com/zPoseidon31/AmberText/releases) always lists the newest version, which may already fix your issue.
+For anything else, the Releases page at [https://zposeidon31.github.io](https://zposeidon31.github.io) always lists the newest version, which may already fix your issue.
 
 ---
 
